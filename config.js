@@ -1,4 +1,4 @@
-/* Ustawienia strony MBPrint. Uzupelnij trzy pola i wgraj plik razem ze strona. */
+/* Ustawienia strony MBForge. Uzupelnij trzy pola i wgraj plik razem ze strona. */
 window.MB_CONFIG = {
   /* Adres formularza z darmowej uslugi, np. Formspree: "https://formspree.io/f/abcdwxyz"
      albo Web3Forms: "https://api.web3forms.com/submit" (wtedy wpisz tez accessKey). */
@@ -7,7 +7,7 @@ window.MB_CONFIG = {
   /* Twoj e-mail, pokazywany klientowi jako awaryjny kontakt. */
   email: "mat17b@wp.pl",
   /* Dane do informacji o prywatnosci (administrator danych). */
-  owner: "MBPrint",
+  owner: "MBForge",
   /* Opcjonalnie: dopisek pod katalogiem, np. miasto odbioru osobistego. */
   pickupNote: ""
 };
