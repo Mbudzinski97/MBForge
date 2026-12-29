@@ -1,7 +1,7 @@
-<title>MBPrint</title>
+<title>MB Forge</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="MBPrint: miniatury z żywicy do RPG i gier planszowych. Wybierz figurki z katalogu albo prześlij własny model i poproś o wycenę.">
+<meta name="description" content="MB Forge: miniatury z żywicy do RPG i gier planszowych. Wybierz figurki z katalogu albo prześlij własny model i poproś o wycenę.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -155,7 +155,7 @@ summary{cursor:pointer;color:var(--gold)}
 </style>
 <body>
 <header class="wrap">
-  <div class="brand"><div id="logo" aria-hidden="false"></div><h1 id="brandName">MBPrint</h1><div class="tag">Miniatury z żywicy</div></div>
+  <div class="brand"><div id="logo" aria-hidden="false"></div><h1 id="brandName">MB Forge</h1><div class="tag">Miniatury z żywicy</div></div>
   <div class="orn" aria-hidden="true">◆</div>
   <p class="lead">Figurki do gier RPG i planszowych, drukowane w technologii żywicznej 8K, w moim własnym projekcie. Wybierz z katalogu albo prześlij swój model. Odpowiem ofertą na e-mail.</p>
   <ul class="steps"><li>Wybierasz figurki lub wklejasz link do modelu</li><li>Wysyłasz zapytanie</li><li>Dostajesz ofertę na e-mail</li></ul>
@@ -213,14 +213,15 @@ summary{cursor:pointer;color:var(--gold)}
 
 <dialog class="mod" id="mod" aria-labelledby="mTitle"><button class="x" id="mClose" type="button" aria-label="Zamknij">×</button><div class="in" id="mBody"></div></dialog>
 <div class="fbar" id="fbar" hidden><div class="wrap"><span id="fbarTxt"></span><a class="btn" href="#formPanel" style="text-decoration:none">Przejdź do zapytania</a></div></div>
-<footer class="wrap"><div class="orn" aria-hidden="true">◆</div><div>© <span id="yr"></span> <span id="ftBrand">MBPrint</span> · własne projekty miniatur · niepomalowane figurki z żywicy</div><div id="ftContact"></div></footer>
+<footer class="wrap"><div class="orn" aria-hidden="true">◆</div><div>© <span id="yr"></span> <span id="ftBrand">MB Forge</span> · własne projekty miniatur · niepomalowane figurki z żywicy</div><div id="ftContact"></div></footer>
 
 <script src="config.js"></script>
 <script src="products.js"></script>
 <script>
 'use strict';
-const CFG=Object.assign({endpoint:'',accessKey:'',email:'',owner:'MBPrint',pickupNote:''},window.MB_CONFIG||{});
-const DATA=Object.assign({brand:'MBPrint',setSize:4,setDiscount:10,ship:15,pickup:0,lead:'',paint:55,tiers:[{min:4,pct:10},{min:6,pct:12}],orderTier:{min:13,pct:15},models:[],bundles:[]},window.MB_DATA||{});
+const CFG=Object.assign({endpoint:'',accessKey:'',email:'',owner:'MB Forge',pickupNote:''},window.MB_CONFIG||{});
+const DATA=Object.assign({brand:'MB Forge',setSize:4,setDiscount:10,ship:15,pickup:0,lead:'',paint:55,tiers:[{min:4,pct:10},{min:6,pct:12}],orderTier:{min:13,pct:15},models:[],bundles:[]},window.MB_DATA||{});
+if(/^mbprint$/i.test(DATA.brand||''))DATA.brand='MB Forge';
 const $=id=>document.getElementById(id);
 const pln=new Intl.NumberFormat('pl-PL',{style:'currency',currency:'PLN'});
 const r2=v=>Math.round(v*100)/100;
